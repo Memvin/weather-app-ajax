@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WeatherNow – Live Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>WeatherNow</h1>
+    <p>Check live weather using the OpenWeatherMap API (AJAX Fetch).</p>
+  </header>
+
+  <main class="main">
+    <section class="search-section">
+      <input
+        type="text"
+        id="cityInput"
+        placeholder="Enter a city name (e.g., Perth, Helsinki)..."
+      />
+      <button id="searchBtn">Search</button>
+    </section>
+
+    <section id="status" class="status" aria-live="polite"></section>
+
+    <section id="results" class="results" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer">
+    <p>Powered by <a href="https://openweathermap.org/api" target="_blank">OpenWeatherMap API</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
