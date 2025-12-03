@@ -52,7 +52,7 @@ https://api.weatherapi.com/v1/current.json?key=02d3d421420d41199e6101642250312&q
 ---
 
 ## Demo Video
-Add your video link here.
+https://memvin.github.io/weather-app-ajax/
 
 ---
 
@@ -62,7 +62,7 @@ Add your video link here.
 - Layout & Interaction: ✔
 - Code Quality: ✔
 - Documentation: ✔
-- Demo Video: will be added before submission
+- Demo Video: ✔
 
 ---
 
