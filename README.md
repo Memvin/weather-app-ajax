@@ -1,7 +1,7 @@
 # WeatherNow – JavaScript AJAX Weather App
 
 This project is part of the JavaScript module (Project 2).
-It is a single-page weather application that uses AJAX (Fetch API) to retrieve live weather data from the WeatherAPI.com REST API.
+It is a single-page weather application that retrieves live weather data using AJAX (Fetch API) from the WeatherAPI.com REST service.
 
 ---
 
@@ -9,15 +9,15 @@ It is a single-page weather application that uses AJAX (Fetch API) to retrieve l
 - Search weather by city name
 - AJAX fetch using async/await
 - Loading indicator
-- Error handling (empty input, invalid city, API/network failures)
+- Error handling (empty input, invalid city, network errors)
 - Displays:
   - Temperature (°C)
   - Feels-like temperature
-  - Condition text and icon
+  - Condition text + icon
   - Humidity
   - Wind speed
 - Fully dynamic UI (no page reload)
-- Clean, minimal layout
+- Clean and minimal layout
 
 ---
 
@@ -25,7 +25,7 @@ It is a single-page weather application that uses AJAX (Fetch API) to retrieve l
 - HTML
 - CSS
 - JavaScript (Fetch API)
-- WeatherAPI.com – Current Weather API
+- WeatherAPI.com (Current Weather API)
 
 ---
 
@@ -38,33 +38,37 @@ README.md      → Documentation
 ---
 
 ## How to Run
-1. Open the folder in VS Code.
-2. Run using Live Server or open index.html directly in a browser.
-3. Add your WeatherAPI key inside script.js:
+1. Open the project folder in VS Code.
+2. Run using Live Server **or** open `index.html` directly in any browser.
+3. Add your WeatherAPI key inside `script.js`:
 
-   const API_KEY = "02d3d421420d41199e6101642250312";
-
----
-
-## API Example
-https://api.weatherapi.com/v1/current.json?key=02d3d421420d41199e6101642250312&q=Perth&aqi=no
+```js
+const API_KEY = "YOUR_API_KEY_HERE";
+```
 
 ---
 
-## Demo Video
+## API Example (safe placeholder)
+```
+https://api.weatherapi.com/v1/current.json?key=YOUR_API_KEY_HERE&q=Perth&aqi=no
+```
+
+---
+
+## Demo
 https://memvin.github.io/weather-app-ajax/
 
 ---
 
 ## Self-Assessment (Rubric)
-- Core Functionality: ✔
-- API Integration: ✔
-- Layout & Interaction: ✔
-- Code Quality: ✔
-- Documentation: ✔
-- Demo Video: ✔
+- Core Functionality: ✔  
+- API Integration: ✔  
+- Layout & Interaction: ✔  
+- Code Quality: ✔  
+- Documentation: ✔  
+- Demo Video: ✔  
 
 ---
 
 ## Summary
-WeatherNow is a simple AJAX-based weather application that demonstrates real-time API integration, dynamic DOM updates, error handling, and a clean user interface using HTML, CSS, and JavaScript.
+WeatherNow is a simple AJAX-based weather application demonstrating API integration, async JavaScript, DOM manipulation, error handling, and clean UI structure using HTML, CSS, and JavaScript.
